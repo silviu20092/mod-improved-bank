@@ -2,6 +2,9 @@
  * Credits: silviu20092
  */
 
+#include "Bag.h"
+#include "Item.h"
+#include "WorldSession.h"
 #include "ObjectMgr.h"
 #include "Chat.h"
 #include "ScriptMgr.h"

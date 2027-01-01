@@ -2,6 +2,8 @@
  * Credits: silviu20092
  */
 
+#include "Creature.h"
+#include "Item.h"
 #include "ScriptMgr.h"
 #include "ScriptedGossip.h"
 #include "Player.h"
